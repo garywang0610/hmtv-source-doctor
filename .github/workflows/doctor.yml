@@ -1,0 +1,32 @@
+name: source doctor
+
+on:
+  schedule:
+    - cron: "0 22 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Verify and merge sources
+        run: python doctor.py
+      - name: Commit refreshed list
+        run: |
+          git config user.name "source-doctor"
+          git config user.email "source-doctor@users.noreply.github.com"
+          git add live.m3u status.json
+          if git diff --cached --quiet; then
+            echo "no change"
+          else
+            git commit -m "chore: refresh live sources $(date -u +%F)"
+          fi
+          git push

@@ -1,0 +1,344 @@
+#EXTM3U
+# 自动测活更新: 2026-12-09T11:30:54+08:00  可用 171 条
+#EXTINF:-1,Asian Food Network亚洲美食频道
+https://hami.gxdx.org/hami/2039.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,BBC Earth
+https://hami.gxdx.org/hami/1510.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,BBC NEWS
+https://hami.gxdx.org/hami/1527.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,CARTOONITO
+https://hami.gxdx.org/hami/1889.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,CBeebies
+https://hami.gxdx.org/hami/1711.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,CCTV 16 4K 超
+https://mursor.ottiptv.cc/mcp/cctv164k.m3u8?userid=625559087&sign=c6d892216debd6da8011b9c43f4d6eaaed4108a4179b74db2866b7e172783050b9c9d1f1b8b7d06f5d418ce73ea68e339ae7e0459bb21c85de66d1177054999aa70dd604a12514128da09e692284de&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,CCTV-12 社会与法
+https://mursor.ottiptv.cc/mcp/cctv12.m3u8?userid=625559087&sign=958123f0ad875a1f286938e344f093abeb081c0d95ca7b28d82852f793c203a205118a51da39f4ac3ac3bef30931546913d4773f194695a0b316e3305cc4b32baf9babe5fe6acd70f9146acc85&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,CCTV-13 新闻
+https://mursor.ottiptv.cc/mcp/cctv13.m3u8?userid=625559087&sign=6bb3abdb70d6b35b709883217d9d2c077b921d694c13e4e6a0eedd0ba4ffc024d168a620966a625b1b85316a0c49e27656bb0e5f1b0b88274a9f8ad02d056929ab3ecd981931f0f2d6178b6ce7&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,CCTV-14 少儿
+https://mursor.ottiptv.cc/mcp/cctv14.m3u8?userid=625559087&sign=f043475d911f98614a7647bd0fb56e3a998df836d57b739f650855dcb69ed0c804616a2d5cbc0987bcee0803b15ac89fb63f6ec7737f1150a1b062f4ada769c0c2fd22c1392cf0e4f5c657a70a&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,CCTV-15 音乐
+https://mursor.ottiptv.cc/mcp/cctv15.m3u8?userid=625559087&sign=0c60567f23dd476be3e3bbf4866fc75e667aa39e126a8b2376ad5b0a67887c607e0c9e805781bb6417df299052df497a157f78fe90a419f44b3ef0438c24593633b069776c31c66a867c6dbf3b&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,CCTV-16 奥林匹克
+https://mursor.ottiptv.cc/mcp/cctv16.m3u8?userid=625559087&sign=6a2648c1df6ca249ecba9915d1c35d6f46d7d54116f01ea24c387398fcdebaf55fda3ef9ee5cd37401052ffd2c21291be4c7ac8942ac843a1aca83323af1882341a4abbf0d9f9152b8d16c136e&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,CCTV-17 农业农村
+https://mursor.ottiptv.cc/mcp/cctv17.m3u8?userid=625559087&sign=aa7dcee36bdd96e7882f37dc0b41bd734778b984240d14a41cef40eebf96961216bbe49d935bb1ba2cf566994c25fe5caa9ac4474357a55cf7c719d1b6e48b2dec83d70d89aaeb2d88e48eb09b&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,CCTV-2 财经
+https://mursor.ottiptv.cc/mcp/cctv2.m3u8?userid=625559087&sign=a29185142f88508d68ee80bb93fe297a5aa3c9e679daef344cfaaf67afd1a4c41ccb99d4d568aa992d3ba62a3300750001f5c8d858989c177e5aa494cd2b18cd0fe8b5f95fe86a8d7dba2709&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,CCTV-3 综艺
+https://mursor.ottiptv.cc/mcp/cctv3.m3u8?userid=625559087&sign=b1cec8a721efcc6f46ad12251de15fb9689efb0def2af79ced630c6b35c8ee953737d324d50066b5527a1a19d3ea51461faf388121e42c3bad65d60e0e96cdfc618758cd6e779fa88d1a4c05&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,CCTV-9 纪录
+https://mursor.ottiptv.cc/mcp/cctv9.m3u8?userid=625559087&sign=03f987a80975b9e19bb2de10b2111f9a5bedea660c654b1d8ccd5013fa745c32d93841a9389ae1bb2671d6599f456e662d213e9b0cf6b636beed2d41cbf481bda0509d3b7deb2d2d83a54e93&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,CCTV怀旧剧场
+https://mursor.ottiptv.cc/mcp/hjjc.m3u8?userid=625559087&sign=6761fadc478aaad97adebcc9bc57c85358c8c7f74ac3719a1ee493c7d9cbafe7f8cbe5988e7ec26598f880754c32d3e37a37fb52d15c8b7c32f18873e763c14bbc8fe448840560fe1ce062&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,CETV1
+https://mursor.ottiptv.cc/mcp/cetv1.m3u8?userid=625559087&sign=840536be991cc04304aec476a968808f2346dedc7f36acf9ee8eeb8940e97d5eff59091f58e279d9442eedde4c95a67c3b8ed5e46fa8093da9644bd50b04ffb140d715fc8547fea17c336a34&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,CNEX纪实频道
+https://hami.gxdx.org/hami/1752.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,CNN国际新闻台
+https://hami.gxdx.org/hami/2003.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,CNN头条新闻台(HLN)
+https://hami.gxdx.org/hami/2004.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,CN卡通频道
+https://hami.gxdx.org/hami/2002.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,CinemaWorld频道
+https://hami.gxdx.org/hami/2097.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,Discovery EVE
+https://hami.gxdx.org/hami/1511.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,Discovery科学台(Science)
+https://hami.gxdx.org/hami/1512.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,DreamWorks
+https://hami.gxdx.org/hami/1836.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,EXTINF:-1 group-title="三立（台湾）",三立新闻
+https://epg.pw/stream/6b49e3faa38adda85abab446f032dc1e686baa0760a9cfa66e2df8fd6fe3b445.m3u8
+#EXTINF:-1,EXTINF:-1 group-title="龙华（台湾）",龙华戏剧
+https://epg.pw/stream/cf908cfdb24cc4a8297f6f7fd955ca7ef3579e892600280fde9cdcfcffb4e481.m3u8
+#EXTINF:-1,EXTINF:-1 tvg-name="BBC Lifestyle" group-title="海外纪录" tvg-id="410365" tvg-logo="https://apl-hamivideo.cdn.hinet.net/HamiVideo/getHamiVideoImg.php?imageId=sourceImages@Live@145@1513.png",BBC Lifestyle
+https://hami.gxdx.org/hami/1513.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,EXTINF:-1 tvg-name="Discovery DMAX" group-title="海外纪录" tvg-id="410297" tvg-logo="https://modapp-chtmod.cdn.hinet.net/MODAPP/getImages.php?imageId=MOD_LIVE_0000000101.png",Discovery DMAX
+https://hami.gxdx.org/hami/1514.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,EXTINF:-1 tvg-name="TVBS新闻" group-title="备用频道" tvg-id="456556" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/TVBS%E6%96%B0%E9%97%BB.png",TVBS新闻
+https://d2jc41c1shgcol.cloudfront.net/live/tvbsnewsqt/playlist.m3u8
+#EXTINF:-1,EXTINF:-1 tvg-name="三立iNEWS" group-title="新闻频道" tvg-id="370173" tvg-logo="https://modapp-chtmod.cdn.hinet.net/MODAPP/getImages.php?imageId=MOD_LIVE_0000000053.png",三立iNEWS
+https://hami.gxdx.org/hami/1690.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,EXTINF:-1 tvg-name="东森新闻台" group-title="备用频道" tvg-id="456552" tvg-logo="https://apl-hamivideo.cdn.hinet.net/HamiVideo/getHamiVideoImg.php?imageId=sourceImages@Live@88@1564_20230303074926.png",东森新闻台
+https://d2jc41c1shgcol.cloudfront.net/live/EBCNews/playlist.m3u8
+#EXTINF:-1,EXTINF:-1 tvg-name="中视新闻" group-title="备用频道" tvg-id="456644" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E4%B8%AD%E8%A7%86%E6%96%B0%E9%97%BB.png",中视新闻
+https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8
+#EXTINF:-1,Fox Sports News
+https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
+#EXTINF:-1,Global Trekker
+https://hami.gxdx.org/hami/1971.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,HBLTV1台
+https://hami.gxdx.org/hami/1981.m3u8?key=e3HEEaNDvK7fpC81ISTwd9cA78iwLYp
+#EXTINF:-1,HBLTV2台
+https://hami.gxdx.org/hami/1982.m3u8?key=e3HEEaNDvK7fpC81ISTwd9cA78iwLYp
+#EXTINF:-1,HGTV居家乐活频道
+https://hami.gxdx.org/hami/1901.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,History
+https://hami.gxdx.org/hami/1859.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,INULTRA
+https://hami.gxdx.org/hami/2056.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,LOVE NATURE
+https://hami.gxdx.org/hami/1867.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,Lifetime
+https://hami.gxdx.org/hami/1970.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,LiveABC互动英语频道
+https://hami.gxdx.org/hami/1914.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,Lotus Macau HD 720p (720p)
+https://cdn4.skygo.mn/live/disk1/Lotus/HLSv3-FTA/Lotus.m3u8
+#EXTINF:-1,Mezzo Live
+https://hami.gxdx.org/hami/1757.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,NHK新闻资讯台
+https://hami.gxdx.org/hami/1974.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,NOW TV (720p)
+https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
+#EXTINF:-1,Nick Jr.
+https://hami.gxdx.org/hami/1939.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,NowMedia Television (1080p)
+https://stream-204968.castr.net/64e0c91d08bff3041638aee3/live_a4243540d4b911f0b624bda5e9a32aa9/index.m3u8
+#EXTINF:-1,NowMedia Television Spanish (1080p)
+https://stream-204968.castr.net/64e0c91d08bff3041638aee3/live_a16fa020f4c411f09ddaa1978319689a/index.m3u8
+#EXTINF:-1,Pet Club TV
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-samsungnz/playlist.m3u8
+#EXTINF:-1,Pet Club TV (1080p)
+https://petclub-samsungaus.amagi.tv/playlist.m3u8
+#EXTINF:-1,ROCK Action
+https://hami.gxdx.org/hami/2005.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,ROCK Entertainment
+https://hami.gxdx.org/hami/1860.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,ROCK X Stream
+https://hami.gxdx.org/hami/1861.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,TVBS新闻
+https://hami.gxdx.org/hami/1560.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,TVBS精采台
+https://hami.gxdx.org/hami/1789.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,Trace Sport Stars
+https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
+#EXTINF:-1,Travel Channel
+https://hami.gxdx.org/hami/1756.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,Warner TV
+https://hami.gxdx.org/hami/1888.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,Wild Earth
+https://wildearth-plex.amagi.tv/masterR1080p.m3u8
+#EXTINF:-1,WionNews
+https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
+#EXTINF:-1,amc电影台
+https://hami.gxdx.org/hami/1546.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,momo亲子台
+https://hami.gxdx.org/hami/1865.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,momo综合台
+https://hami.gxdx.org/hami/2094.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,tvN
+https://hami.gxdx.org/hami/1884.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,三立台湾台
+https://epg.pw/stream/79a263b6160e568f6d3cd91417334e5b08f1638bf5990da99c65d94589d35fb7.m3u8
+#EXTINF:-1,三立新闻
+https://hami.gxdx.org/hami/1516.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,东南卫视
+https://mursor.ottiptv.cc/mcp/dongnan.m3u8?userid=625559087&sign=56055f1b09acc53a578c45feb986f5500531c6f088044161ca39bce9ab9d4b5a1116d1f45628c87a26b936b2bc94d0a1ceb54e1b1e0e1a5ef1acb206f16d13e180ec755302afe50f2f018faa6e84&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,东森幼幼台
+https://epg.pw/stream/de717f629316508933939cc9d90e62b3a86d6377aff1ca390e1717e68c960eb4.m3u8
+#EXTINF:-1,东森戏剧
+https://epg.pw/stream/5dc124caeeb73ea07e5542cca877600b90f87a42e72b579e267528c3411b073f.m3u8
+#EXTINF:-1,东森新闻台
+https://hami.gxdx.org/hami/1564.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,东森综合
+https://epg.pw/stream/d8efe6bedc4a8852aafaf7f5e2c0f72096e12f314da5ce617922dd6802352486.m3u8
+#EXTINF:-1,东森超视
+https://epg.pw/stream/399d56f2f9e2d86aca7f158f518a9cdbe9b672cf3ad82813361922e06eaf4abe.m3u8
+#EXTINF:-1,中天新聞
+https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8
+#EXTINF:-1,中央气象署影音频道
+https://hami.gxdx.org/hami/1508.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,中视新闻
+https://hami.gxdx.org/hami/1567.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,中视经典
+https://hami.gxdx.org/hami/1566.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,中视菁采
+https://hami.gxdx.org/hami/1541.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,亚洲旅游台
+https://hami.gxdx.org/hami/2070.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,八大精彩台
+https://hami.gxdx.org/hami/1528.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,八大综艺台
+https://hami.gxdx.org/hami/1549.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,兵团卫视
+https://mursor.ottiptv.cc/mcp/bintuan.m3u8?userid=625559087&sign=3f6667a05ec4b1ad37f196c23c9e164c29e02b0325e9daeb8206ee631cff8c2fc89578fd40eb6733c9eb9e106e789a969781f5a33a393a97c2acb0bd41b610587a3aa64a6eab3118d3291e2dce67&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,内蒙古卫视
+https://mursor.ottiptv.cc/mcp/neimenggu.m3u8?userid=625559087&sign=5ae2f9f13dacafe2d8618cd964233dccd28e46b120447172cbd4500ebdb5ee55c1453aa244305b3b90e6a4401aca96ea801daf7b87ff5cac0e7a24d7befad5e60fabfc4fe0b4bc0f228a47391549d510&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,凤凰古城东关门
+https://gcalic.v.myalicdn.com/gc/fhgcdgm_1/index.m3u8
+#EXTINF:-1,凤凰古城南华山
+https://gcalic.v.myalicdn.com/gc/fhgcdnhs_1/index.m3u8
+#EXTINF:-1,凤凰香港
+https://epg.pw/stream/5f16dc7fc8aaaed3205516c63e4a8c24bca9dbba1181684244729cf574505b0e.m3u8
+#EXTINF:-1,北京卫视
+https://mursor.ottiptv.cc/mcp/beijing.m3u8?userid=625559087&sign=574c172109852214017da57f25c9256575b7ae74d6ea361bd9eaa1e9f857206259f1705931aa71b73021bccb04425ace77d786e81661097998afbeef66275823eff3aa70ed159669109b28c6b654&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,华艺中文台
+https://hami.gxdx.org/hami/1825.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,华视新闻资讯
+https://hami.gxdx.org/hami/1569.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,南国都市4K
+https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
+#EXTINF:-1,博斯无限二台
+https://hami.gxdx.org/hami/1973.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,博斯无限台
+https://hami.gxdx.org/hami/1882.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,博斯网球台
+https://hami.gxdx.org/hami/1903.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,博斯运动一台
+https://hami.gxdx.org/hami/1845.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,博斯运动二台
+https://hami.gxdx.org/hami/2110.m3u8?key=e3HEEaNDvK7fpC81ISTwd9cA78iwLYp
+#EXTINF:-1,博斯運動一台HD
+https://sg.jjg.ccwu.cc/ovo-stream/live1261.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1,博斯高球一台
+https://hami.gxdx.org/hami/1846.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,博斯魅力网
+https://hami.gxdx.org/hami/1972.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,古典音乐台
+https://hami.gxdx.org/hami/1539.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,台视
+https://hami.gxdx.org/hami/1519.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,台视综合
+https://hami.gxdx.org/hami/1790.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,台视财经
+https://hami.gxdx.org/hami/1791.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,四川卫视
+https://mursor.ottiptv.cc/mcp/sichuan.m3u8?userid=625559087&sign=2491944bf66125ea69523c975e570afddb0a7d9500e6c42694c5ba22d40f5539ce944a427733afd9aa0e5ecc24044fc67a34e31cce4659a396ca72dc0a19bfe0d70bf3b367aa7fac1e6101f54e71&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,国学频道
+https://mursor.ottiptv.cc/mcp/guoxue.m3u8?userid=625559087&sign=5473b1d6ac8380533cbb1adf11af539b56389f21214ec3ac55c85cdb7f9bf0aad4b5d37a63989b75d5fb6217d94a0237847fc835a3a0d51b832bca00869b5ed815cfed57d57a47080679e6df83&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,天津卫视
+https://mursor.ottiptv.cc/mcp/tianjing.m3u8?userid=625559087&sign=e85c611a9c7f52f5d6e99df0f9a4f99da51b92d2c2a20488c8965dddc9a4986e367d8511e3423ff2e98ef38394ba5e3e11d2195618ac8d4a2df7223db4f8398e464690fc61c94630ac5739ee5edbbb&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,安徽卫视
+https://mursor.ottiptv.cc/mcp/anhui.m3u8?userid=625559087&sign=38df42c3a85c88e16f7bdcbf28045bc2522e5159e211104e82e9ba7c9908cb015ed5652fc8ec2f60ce42d53401b5be248eb7f903a1d54c3c8aa115a35d593961a442ccaa2f62c71333a073ab&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,寰宇新闻
+https://hami.gxdx.org/hami/2069.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,寰宇财经台
+https://hami.gxdx.org/hami/1841.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,尼克儿童频道
+https://hami.gxdx.org/hami/1851.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,山东卫视
+https://mursor.ottiptv.cc/mcp/shandong.m3u8?userid=625559087&sign=f5663fd176dfa2713984f6828d1621a94ed261b90ed2e14ddd128e81afcfd999610dcf1d11827540692f8de04d7b20774f159bd26396038d47309a0b5cf9545ceadde337c66c7faf035e68c3e95b8f&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,山西卫视
+https://mursor.ottiptv.cc/mcp/shanxi.m3u8?userid=625559087&sign=b3e1e2a37904b5110afe95905ea8f57c3b4243f5bf066c72e6ddc1bdf27ba67dfaccd677812d4d65f8d4276dbee349f744d66c04edeae1ad85ba3ed6788bfc5f1560b2a7683fc3234429e4fa98&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,广东卫视
+https://mursor.ottiptv.cc/mcp/guangdong.m3u8?userid=625559087&sign=9d30fad8abcd083a606d67325bb7721195d55871e62a76bc03b71ca56721b079ab2e48cfecebceeebcca3eea48acdacf2c962ce05aa7f1b3a3b33c24b3690a6f69217a28a4cd0c11235b3e5f95309d31&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,广西卫视
+https://mursor.ottiptv.cc/mcp/guangxi.m3u8?userid=625559087&sign=636443dd93dfed13ed71320249d7dc38a81b28a10119c9935a27779d49e990477790ee75261d0d9e9a451dbb3f670cdaf2aa1eb0d560e8b45f7588aca545bca9396136b03fe785ce7892bb0e3540&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,延边卫视
+https://srs.iyb983.cn/video/CYS/index.m3u8
+#EXTINF:-1,影迷数位电影台
+https://hami.gxdx.org/hami/1689.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,影迷数位纪实台
+https://hami.gxdx.org/hami/2113.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,新加坡-CNA
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index_5.m3u8
+#EXTINF:-1,日本-FNN
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news4-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1,日本-MBS新闻
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news5-cmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1,日本-NHK World-Japan
+https://media-osa.hls.nhkworld.jp/hls/w/live/master.m3u8
+#EXTINF:-1,日本-Weathernews
+https://rch01e-alive-hls.akamaized.net/38fb45b25cdb05a1/out/v1/4e907bfabc684a1dae10df8431a84d21/index.m3u8
+#EXTINF:-1,日本-东京电视台
+https://tvtokyo.mov3.co/hls/tvtokyo.m3u8|Referer=https://mov3.co/
+#EXTINF:-1,日本-日视NEWS
+https://cdn-apne1.tsv2.amagi.tv/linear/amg01287-rakutentvjapan-news1hlscmaf-rakutenjp/playlist.m3u8
+#EXTINF:-1,民视
+https://hami.gxdx.org/hami/1534.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,民视台湾
+https://hami.gxdx.org/hami/1579.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,民视影剧台
+https://hami.gxdx.org/hami/1551.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,民视新闻
+https://hami.gxdx.org/hami/1533.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,民视第一
+https://hami.gxdx.org/hami/1535.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,民视综艺台
+https://hami.gxdx.org/hami/1550.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,江西卫视
+https://mursor.ottiptv.cc/mcp/jiangxi.m3u8?userid=625559087&sign=47f5568a59b00d0ffdc0637df01a46ca85b8260241388837c510f7a71658eac23c52079fe96b5463130a49c6f76f1d5ca142815c117db92fbd2efc37dbdea445a036db4b632854914f034f6b11f9&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,浙江卫视
+https://ali-xwl.cztv.com/live/channel4k2160p.m3u8
+#EXTINF:-1,海南卫视
+https://mursor.ottiptv.cc/mcp/hainan.m3u8?userid=625559087&sign=d1565e484b726fdcd5b716039247d22d125fbffe2fb8c0c07aa70dcddfeaa83360e25ec7638dd2b417f767e9ddf941c80b7ba7bf392db76339242f514ce028549afb06d9cf28969be09269ea43&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,湖北卫视
+https://mursor.ottiptv.cc/mcp/hubei.m3u8?userid=625559087&sign=81b7d632f4f8b208a47f054f70fc95191e049d80378163760577b2534dccba10fd80a06ece0412b0d3ce7dcbc0db456ae9bbd6fac7ec1c28f2f837d0afaf108d7639f95cb8bf7e3ba1c38fe3&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,湖南卫视
+https://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+#EXTINF:-1,爱尔达体育2台
+https://hami.gxdx.org/hami/1743.m3u8?key=e3HEEaNDvK7fpC81ISTwd9cA78iwLYp
+#EXTINF:-1,爱尔达体育3台
+https://hami.gxdx.org/hami/1745.m3u8?key=e3HEEaNDvK7fpC81ISTwd9cA78iwLYp
+#EXTINF:-1,爱尔达体育4台
+https://hami.gxdx.org/hami/2055.m3u8?key=e3HEEaNDvK7fpC81ISTwd9cA78iwLYp
+#EXTINF:-1,爱尔达体育MAX1台
+https://hami.gxdx.org/hami/1853.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,爱尔达体育MAX2台
+https://hami.gxdx.org/hami/1854.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,爱尔达体育MAX3台
+https://hami.gxdx.org/hami/1855.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,爱尔达体育MAX4台
+https://hami.gxdx.org/hami/1856.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,爱尔达宠物运动台
+https://hami.gxdx.org/hami/1518.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,爱尔达影剧台
+https://hami.gxdx.org/hami/1517.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,爱尔达日韩台
+https://hami.gxdx.org/hami/2079.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,爱尔达综合
+https://hami.gxdx.org/hami/1573.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,猪哥亮歌厅秀
+https://hami.gxdx.org/hami/1548.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,石家庄新闻综合
+https://live.sjzntv.cn/rftlive/809631088acd4294b547de1b96bb0001/809631088acd4294b547de1b96bb0001.m3u8
+#EXTINF:-1,福建漳州醉美沙滩翡翠湾
+https://gcalic.v.myalicdn.com/gc/fcw03_1/index.m3u8
+#EXTINF:-1,空中英语教室
+https://hami.gxdx.org/hami/1553.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,罪案侦缉频道
+https://hami.gxdx.org/hami/2019.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,西藏卫视
+https://mursor.ottiptv.cc/mcp/xizang.m3u8?userid=625559087&sign=b352e8163387db4fd967e1c100bbadcc392cc07e5bfebff440f65f98bf032167a65fd4032c96eb6fa65c0a4eeaab67db496e16fdc50d8fbf93c3e448eaa4ce2fdcba46cac8fbec14bae39498a5&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,贵州卫视
+https://mursor.ottiptv.cc/mcp/guizhou.m3u8?userid=625559087&sign=1a85de6e3896311da8c9835dde66e6821bf3b0ce6b47220d9770eb4108065eb0c8d92f9b6d9cda72b30eb6337842c9036bcc67c76cb9423fe93692bcf847a7bd45a92d3149e8c4d42081802fba9a&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,辽宁卫视
+https://mursor.ottiptv.cc/mcp/liaoning.m3u8?userid=625559087&sign=6d373e767c758d76a7a7943ccff75b00a159402c33dc403c80616fa6ebf2bc374fea0acaff777b743a061f84da232d37836154e075ddf2d96292fad5cadd289e54a2b7336317eb5da23cd9e7b13092&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,达文西频道
+https://hami.gxdx.org/hami/1547.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,采昌影剧台
+https://hami.gxdx.org/hami/1635.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,重庆卫视
+https://mursor.ottiptv.cc/mcp/chongqing.m3u8?userid=625559087&sign=db7dc30e9f6df46fb36c5d38dede360034005bb419aeee986390463b6dcad80669f0545ee2e634907a6ef4b7e141ee5a11a164c5d7ca94c7221d7fab908132029e25980c6c55e97350fb98bd3ed0e050&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,金光布袋戏
+https://hami.gxdx.org/hami/1915.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,陕西卫视
+https://mursor.ottiptv.cc/mcp/shanxiws.m3u8?userid=625559087&sign=6e2f6d4ee5043806cbbe5b7c0b0124530d78a8f9edbbd14c2296c2e98026611d117052de242401fef2f5888ee13cd455ef8d16b8523d70d91144adcd61977df44dd7a81e97940b3626e6b0f3a01203&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,靖天中文台
+https://hami.gxdx.org/hami/2114.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,靖天日本台
+https://hami.gxdx.org/hami/1652.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,靖天育乐台
+https://hami.gxdx.org/hami/2095.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,靖洋戏剧台
+https://hami.gxdx.org/hami/2096.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,非凡新闻
+https://hami.gxdx.org/hami/1650.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,韩国-Arirang TV
+https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b3256000_sleng.m3u8
+#EXTINF:-1,麦哲伦频道
+https://hami.gxdx.org/hami/2093.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,黑龙江卫视
+https://mursor.ottiptv.cc/mcp/heilongjiang.m3u8?userid=625559087&sign=7b71aa74e4999114f578e1a0edbf65447fcd67b5a9888bb2f946831c721ce161065fa8d4bceea4065fef5a7e1fdc1c19cd696a2ea886f68d7cea59680c8a7e991dd357717892b1fbe3af512c05728c5c9fd67c&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,龙华偶像
+https://hami.gxdx.org/hami/1904.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,龙华影剧
+https://hami.gxdx.org/hami/1542.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,龙华戏剧
+https://hami.gxdx.org/hami/1839.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,龙华电影
+https://hami.gxdx.org/hami/1840.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
