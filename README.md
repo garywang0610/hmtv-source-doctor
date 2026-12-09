@@ -4,7 +4,7 @@
 
 ## 订阅地址
 
-`https://raw.githubusercontent.com/garywang0610/hmtv-source-doctor/main/live.m3u`
+`https://cdn.jsdelivr.net/gh/garywang0610/hmtv-source-doctor@main/live.m3u`（国内直连；raw.githubusercontent.com 国内常不通）
 
 ## 工作机制
 
