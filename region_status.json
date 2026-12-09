@@ -1,0 +1,27 @@
+{
+  "香港": {
+    "candidates": 156,
+    "unique": 49,
+    "alive": 30
+  },
+  "台湾": {
+    "candidates": 301,
+    "unique": 171,
+    "alive": 64
+  },
+  "日本": {
+    "candidates": 42,
+    "unique": 27,
+    "alive": 16
+  },
+  "韩国": {
+    "candidates": 55,
+    "unique": 53,
+    "alive": 32
+  },
+  "欧美公共信号": {
+    "candidates": 141,
+    "unique": 109,
+    "alive": 80
+  }
+}
