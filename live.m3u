@@ -1,5 +1,5 @@
 #EXTM3U
-# 自动测活更新: 2026-12-10T18:02:54+08:00  可用 424 条
+# 自动测活更新: 2026-12-11T19:13:39+08:00  可用 420 条
 #EXTINF:-1,AMC 電影台HD
 http://sg.jjg.ccwu.cc/stream/live1032.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1,AMC電影台
@@ -262,8 +262,6 @@ https://hami.gxdx.org/hami/1859.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0
 https://hami.gxdx.org/hami/2056.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,JET綜合HD
 http://50.7.38.210:8072/jet/playlist.m3u8?tid=mcf8bbea8e5a04&ct=11720570279&tsum=dbcd3bee1c683eb9c17eed335f7ac46e
-#EXTINF:-1,KIX
-http://caonima.898757.xyz/l/GEmG3wAGpgcDvi40I7DMpCbnuYrQlRDQXWBTwUvgRuc0OM02FBrC952M3tPAOtYa/index.m3u8
 #EXTINF:-1,LOVE NATURE
 https://hami.gxdx.org/hami/1867.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,Lifetime
@@ -302,8 +300,6 @@ https://stream-204968.castr.net/64e0c91d08bff3041638aee3/live_a16fa020f4c411f09d
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-samsungnz/playlist.m3u8
 #EXTINF:-1,Pet Club TV (1080p)
 https://petclub-samsungaus.amagi.tv/playlist.m3u8
-#EXTINF:-1,PopC
-https://lihi.cc/Gp1Qg
 #EXTINF:-1,ROCK Action
 https://hami.gxdx.org/hami/2005.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,ROCK Entertainment
@@ -590,8 +586,6 @@ https://mursor.ottiptv.cc/mcp/guangdong.m3u8?userid=625559087&sign=9d30fad8abcd0
 https://mursor.ottiptv.cc/mcp/guangxi.m3u8?userid=625559087&sign=636443dd93dfed13ed71320249d7dc38a81b28a10119c9935a27779d49e990477790ee75261d0d9e9a451dbb3f670cdaf2aa1eb0d560e8b45f7588aca545bca9396136b03fe785ce7892bb0e3540&auth_token=b53cabde7cf057c80eee65d5c77f0978
 #EXTINF:-1,廈門衛視
 http://sg.jjg.ccwu.cc/stream/live1033.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-#EXTINF:-1,延边卫视
-https://srs.iyb983.cn/video/CYS/index.m3u8
 #EXTINF:-1,影迷数位电影台
 https://hami.gxdx.org/hami/1689.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,影迷数位纪实台
@@ -682,8 +676,6 @@ http://120.76.248.139/live/bfgd/4200000108.m3u8
 http://1.94.31.214/php/hebei.php?id=hbys
 #EXTINF:-1,河北文旅体育
 http://1.94.31.214/php/hebei.php?id=hbds
-#EXTINF:-1,河北经济生活
-http://1.94.31.214/php/hebei.php?id=jjsh
 #EXTINF:-1,河南卫视
 https://mursor.ottiptv.cc/mcp/henan.m3u8?userid=625559087&sign=b97f736cac18cac7c21d31aa21919c57e0cf011e248129a0b82135c6402b7447d0ffbc6cc029eb650e9a5f8112bd41d6dab60d386bf199d31b737df01d3c6d3896f98218655317d1b1066574&auth_token=b53cabde7cf057c80eee65d5c77f0978
 #EXTINF:-1,法國時裝頻道
@@ -728,10 +720,10 @@ https://hami.gxdx.org/hami/2079.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0
 https://hami.gxdx.org/hami/1573.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,猪哥亮歌厅秀
 https://hami.gxdx.org/hami/1548.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,甘肃卫视
+http://218.13.170.98:9901/tsfile/live/0141_1.m3u8
 #EXTINF:-1,电影原声台CMusic
 https://hami.gxdx.org/hami/1938.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
-#EXTINF:-1,石家庄新闻综合
-https://live.sjzntv.cn/rftlive/809631088acd4294b547de1b96bb0001/809631088acd4294b547de1b96bb0001.m3u8
 #EXTINF:-1,福建漳州醉美沙滩翡翠湾
 https://gcalic.v.myalicdn.com/gc/fcw03_1/index.m3u8
 #EXTINF:-1,空中英语教室
