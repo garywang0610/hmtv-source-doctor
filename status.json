@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-12T19:34:32+08:00",
+  "updated_at": "2026-12-13T17:20:09+08:00",
   "sources": [
     {
       "name": "jams",
       "ok": true,
-      "parsed": 816
+      "parsed": 812
     },
     {
       "name": "psd",
@@ -17,8 +17,8 @@
       "parsed": 0
     }
   ],
-  "parsed": 1062,
-  "unique": 524,
-  "kept": 402,
-  "removed": 122
+  "parsed": 1058,
+  "unique": 522,
+  "kept": 377,
+  "removed": 145
 }
