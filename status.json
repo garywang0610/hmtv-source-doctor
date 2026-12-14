@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T17:20:09+08:00",
+  "updated_at": "2026-12-14T17:44:58+08:00",
   "sources": [
     {
       "name": "jams",
@@ -19,6 +19,6 @@
   ],
   "parsed": 1058,
   "unique": 522,
-  "kept": 377,
-  "removed": 145
+  "kept": 346,
+  "removed": 176
 }
