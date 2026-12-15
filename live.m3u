@@ -1,5 +1,5 @@
 #EXTM3U
-# 自动测活更新: 2026-12-14T17:44:58+08:00  可用 346 条
+# 自动测活更新: 2026-12-15T23:49:55+08:00  可用 412 条
 #EXTINF:-1,AMC 電影台HD
 http://sg.jjg.ccwu.cc/stream/live1032.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1,AMC電影台
@@ -18,16 +18,20 @@ https://lihi.cc/mg1P5
 http://50.7.38.210:8072/bbcearth_twn/playlist.m3u8
 #EXTINF:-1,BBC Earth
 https://hami.gxdx.org/hami/1510.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,BBC NEWS
+https://hami.gxdx.org/hami/1527.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,Bloomberg News
 https://cc.qquu.bid/nas2-hotel/stream/live1066.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1,CARTOONITO
+https://hami.gxdx.org/hami/1889.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,CATCHPLAY電影
 http://50.7.38.210:8072/catchplay_twn/playlist.m3u8?tid=ma51023a5bb5c15986498&ct=17874&tsum=2de38c0bcaece3cb5c50d0d600357cb0
+#EXTINF:-1,CBeebies
+https://hami.gxdx.org/hami/1711.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,CCTV 16 4K 超
 https://mursor.ottiptv.cc/mcp/cctv164k.m3u8?userid=625559087&sign=c6d892216debd6da8011b9c43f4d6eaaed4108a4179b74db2866b7e172783050b9c9d1f1b8b7d06f5d418ce73ea68e339ae7e0459bb21c85de66d1177054999aa70dd604a12514128da09e692284de&auth_token=b53cabde7cf057c80eee65d5c77f0978
 #EXTINF:-1,CCTV 4K 超
 http://107.150.52.50:82/live/cctv4k.m3u8
-#EXTINF:-1,CCTV 8K 超
-http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1,CCTV-1 综合
 https://mursor.ottiptv.cc/mcp/cctv1.m3u8?userid=625559087&sign=7d9b16f05252be3f530aa8db9c1267d2de54167e5dfb71614817ec390d1907119481b05d901fed564df8d685048eefe9c778bd1df9214e74c0d726c53bf84006c678491e6960f5c022483aaa&auth_token=b53cabde7cf057c80eee65d5c77f0978
 #EXTINF:-1,CCTV-10 科教
@@ -90,6 +94,10 @@ https://hami.gxdx.org/hami/2003.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0
 https://hami.gxdx.org/hami/2004.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,CN卡通頻道
 http://50.7.38.210:8072/momo1_twn/playlist.m3u8?tid=md272f875bb6916787346&ct=17874&tsum=0c38bae20c6db7e76ad1418654c8ccd4
+#EXTINF:-1,CN卡通频道
+https://hami.gxdx.org/hami/2002.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,CinemaWorld频道
+https://hami.gxdx.org/hami/2097.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,DAZN 1
 http://50.7.38.210:8072/dazn1_twn/playlist.m3u8
 #EXTINF:-1,DAZN 2
@@ -104,6 +112,8 @@ http://50.7.38.210:8072//discoverysc_twn/playlist.m3u8?tid=mc6599c2e8abf17200438
 https://hami.gxdx.org/hami/1511.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,Discovery科学台(Science)
 https://hami.gxdx.org/hami/1512.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,DreamWorks
+https://hami.gxdx.org/hami/1836.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,DreamWorks夢工廠
 https://cc.qquu.bid/nas2-wireless/ovo-stream/live1271.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1,EXTINF:-1 group-title="三立（台湾）",三立新闻
@@ -156,6 +166,8 @@ http://50.7.38.210:8072/ctinews/playlist.m3u8
 https://cc.qquu.bid/nas2-hotel/stream/live1022.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1,EXTINF:-1 tvg-name="中視HD" group-title="台湾电视（BMH）" tvg-id="456508" tvg-logo="https://p-cdnstatic.svc.litv.tv/pics/logo_litv_4gtv-4gtv040_tv.png",中視HD
 https://cc.qquu.bid/nas2-hotel/stream/live1048.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1,EXTINF:-1 tvg-name="中視新聞HD" group-title="台湾电视（BMH）" tvg-id="456644" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E4%B8%AD%E8%A6%96%E6%96%B0%E8%81%9EHD.png",中視新聞HD
+https://cc.qquu.bid/nas2-wireless/alt-stream/live1115.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1,EXTINF:-1 tvg-name="中视新闻" group-title="备用频道" tvg-id="456644" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E4%B8%AD%E8%A7%86%E6%96%B0%E9%97%BB.png",中视新闻
 https://d2jc41c1shgcol.cloudfront.net/live/ctvnewsqt/playlist.m3u8
 #EXTINF:-1,EXTINF:-1 tvg-name="八大戲劇HD" group-title="台湾电视（BMH）" tvg-id="456542" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%85%AB%E5%A4%A7%E6%88%B2%E5%8A%87HD.png",八大戲劇HD
@@ -164,14 +176,12 @@ https://cc.qquu.bid/nas2-hotel/stream/live1057.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvl
 https://cc.qquu.bid/nas2-hotel/stream/live1043.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1,EXTINF:-1 tvg-name="八大綜合HD" group-title="台湾电视（BMH）" tvg-id="456528" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%85%AB%E5%A4%A7%E7%B6%9C%E5%90%88HD.png",八大綜合HD
 https://cc.qquu.bid/nas2-hotel/stream/live1019.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-#EXTINF:-1,EXTINF:-1 tvg-name="公視HD" group-title="台湾电视（BMH）" tvg-id="457215" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%85%AC%E8%A6%96HD.png",公視HD
-https://cc.qquu.bid/nas2-hotel/stream/live1201.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1,EXTINF:-1 tvg-name="動物星球HD" group-title="台湾电视（BMH）" tvg-id="456521" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%8B%95%E7%89%A9%E6%98%9F%E7%90%83HD.png",動物星球HD
 https://cc.qquu.bid/nas2-hotel/stream/live1004.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-#EXTINF:-1,EXTINF:-1 tvg-name="台視HD" group-title="台湾电视（BMH）" tvg-id="456505" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%8F%B0%E8%A7%86.png",台視HD
-https://cc.qquu.bid/nas2-hotel/stream/live1047.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1,EXTINF:-1 tvg-name="台視新聞HD" group-title="台湾电视（BMH）" tvg-id="456645" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%8F%B0%E8%A6%96%E6%96%B0%E8%81%9EHD.png",台視新聞HD
 https://cc.qquu.bid/nas2-wireless/alt-stream/live1107.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1,EXTINF:-1 tvg-name="台視綜合HD" group-title="台湾电视（BMH）" tvg-id="456647" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%8F%B0%E8%A7%86%E7%BB%BC%E5%90%88.png",台視綜合HD
+https://cc.qquu.bid/nas2-wireless/alt-stream/live1109.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1,EXTINF:-1 tvg-name="壹新聞HD" group-title="台湾电视（BMH）" tvg-id="457339" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%A3%B9%E6%96%B0%E8%81%9EHD.png",壹新聞HD
 https://cc.qquu.bid/nas2-hotel/stream/live1242.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1,EXTINF:-1 tvg-name="好萊塢電影HD" group-title="台湾电视（BMH）" tvg-id="456570" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E5%A5%BD%E8%90%8A%E5%A1%A2%E9%9B%BB%E5%BD%B1HD.png",好萊塢電影HD
@@ -184,8 +194,6 @@ https://cc.qquu.bid/nas2-hotel/stream/live1189.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvl
 https://cc.qquu.bid/nas2-hotel/stream/live1192.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1,EXTINF:-1 tvg-name="東森幼幼HD" group-title="台湾电视（BMH）" tvg-id="456525" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%9D%B1%E6%A3%AE%E5%B9%BC%E5%B9%BCHD.png",東森幼幼HD
 https://cc.qquu.bid/nas2-hotel/stream/live1008.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
-#EXTINF:-1,EXTINF:-1 tvg-name="東森戲劇HD" group-title="台湾电视（BMH）" tvg-id="456541" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%9D%B1%E6%A3%AE%E6%88%B2%E5%8A%87HD.png",東森戲劇HD
-https://cc.qquu.bid/nas2-hotel/stream/live1042.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1,EXTINF:-1 tvg-name="東森新聞HD" group-title="台湾电视（BMH）" tvg-id="456552" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%9D%B1%E6%A3%AE%E6%96%B0%E8%81%9EHD.png",東森新聞HD
 https://cc.qquu.bid/nas2-hotel/stream/live1014.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1,EXTINF:-1 tvg-name="東森綜合HD" group-title="台湾电视（BMH）" tvg-id="456532" tvg-logo="https://cdn.jsdelivr.net/gh/jamsluuuuu/iptv@main/logos/%E6%9D%B1%E6%A3%AE%E7%B6%9C%E5%90%88HD.png",東森綜合HD
@@ -222,6 +230,10 @@ http://50.7.38.210:8072/eyetvtravel_twn/playlist.m3u8?tid=m3e96290c929116279255&
 https://skynewsau-live-premium.akamaized.net/hls/live/2105307/foxsportsnews/live_1080p.m3u8
 #EXTINF:-1,Global Trekker
 https://hami.gxdx.org/hami/1971.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,HBLTV1台
+https://hami.gxdx.org/hami/1981.m3u8?key=e3HEEaNDvK7fpC81ISTwd9cA78iwLYp
+#EXTINF:-1,HBLTV2台
+https://hami.gxdx.org/hami/1982.m3u8?key=e3HEEaNDvK7fpC81ISTwd9cA78iwLYp
 #EXTINF:-1,HBO HD
 http://50.7.38.210:8072/hbohd_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=af9f63e3ce17d907fc75fc549b2b88c4&st2=1607359673&ss=fb6fb6091c683a55e8a064f9ba1f0a8c
 #EXTINF:-1,HBO原創
@@ -230,12 +242,26 @@ http://50.7.38.210:8072/hbosignature_twn/playlist.m3u8?tid=m48ee99a5dacb15948906
 http://50.7.38.210:8072/fyi_twn/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=aed7d579226f08c1dc74a19e76c725b0
 #EXTINF:-1,HBO強檔
 http://50.7.38.210:8072/hbohits_twn/playlist.m3u8?tid=ma34564be88dc14041284&ct=17874&tsum=4c27530a08ffe34dd956619fd0f36a22
+#EXTINF:-1,HGTV居家乐活频道
+https://hami.gxdx.org/hami/1901.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,History
+https://hami.gxdx.org/hami/1859.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,INULTRA
+https://hami.gxdx.org/hami/2056.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,JET綜合HD
 http://50.7.38.210:8072/jet/playlist.m3u8?tid=mcf8bbea8e5a04&ct=11720570279&tsum=dbcd3bee1c683eb9c17eed335f7ac46e
+#EXTINF:-1,LOVE NATURE
+https://hami.gxdx.org/hami/1867.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,Lifetime
+https://hami.gxdx.org/hami/1970.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,LiveABC互动英语频道
+https://hami.gxdx.org/hami/1914.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,Lotus Macau HD 720p (720p)
 https://cdn4.skygo.mn/live/disk1/Lotus/HLSv3-FTA/Lotus.m3u8
 #EXTINF:-1,MTV
 http://50.7.38.210:8072/mtvhd_twn/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=70664b52411a3cc82615d4b8f95f38da
+#EXTINF:-1,Mezzo Live
+https://hami.gxdx.org/hami/1757.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,NHK BS
 https://cc.qquu.bid/nas2-wireless/alt-stream/live1155.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1,NHK BSP
@@ -244,10 +270,14 @@ https://cc.qquu.bid/nas2-wireless/alt-stream/live1154.m3u8?key=XqVGqY6w4-aUy3ROc
 https://cc.qquu.bid/nas2-hotel/stream/live1027.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1,NHK WORLD
 https://cc.qquu.bid/nas2-hotel/stream/live1245.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1,NHK新闻资讯台
+https://hami.gxdx.org/hami/1974.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,NOW NEWS
 http://cdn.163189.xyz/163189/now
 #EXTINF:-1,NOW TV (720p)
 https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8
+#EXTINF:-1,Nick Jr.
+https://hami.gxdx.org/hami/1939.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,Now 14 (1080p)
 https://r.il.cdn-redge.media/livehls/oil/ch14/live/ch14/live.livx/playlist.m3u8
 #EXTINF:-1,NowMedia Television (1080p)
@@ -258,6 +288,12 @@ https://stream-204968.castr.net/64e0c91d08bff3041638aee3/live_a16fa020f4c411f09d
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg01076-lightningintern-petclub-samsungnz/playlist.m3u8
 #EXTINF:-1,Pet Club TV (1080p)
 https://petclub-samsungaus.amagi.tv/playlist.m3u8
+#EXTINF:-1,ROCK Action
+https://hami.gxdx.org/hami/2005.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,ROCK Entertainment
+https://hami.gxdx.org/hami/1860.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,ROCK X Stream
+https://hami.gxdx.org/hami/1861.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,RTHK 31
 https://www.rthk.hk/feeds/dtt/rthktv31_https.m3u8
 #EXTINF:-1,RTHK 32
@@ -276,22 +312,40 @@ http://38.64.72.148:80/hls/modn/list/4005/chunklist0.m3u8
 http://50.7.38.210:8072/tvbs_n/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=aeb784b1c69b56b185406e99a456d29d
 #EXTINF:-1,TVBS新闻
 https://hami.gxdx.org/hami/1560.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,TVBS欢乐台
+https://hami.gxdx.org/hami/1559.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,TVBS歡樂HD
 http://50.7.38.210:8072/tvbshuanle_twn/playlist.m3u8?tid=mcd0148723081a&ct=11534127487&tsum=68469d6aac158931d2da4f76b6208105
 #EXTINF:-1,TVBS精采
 http://50.7.38.210:8072/jingtianintl_twn/playlist.m3u8?tid=MC7C4153806141538061&ct=19254&tsum=79854f3ccdc23693ea39da52af54d35b
+#EXTINF:-1,TVBS精采台
+https://hami.gxdx.org/hami/1789.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,Trace Sport Stars
 https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
+#EXTINF:-1,Trace Urban
+https://hami.gxdx.org/hami/1758.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,Travel Channel
+https://hami.gxdx.org/hami/1756.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,Warner TV
+https://hami.gxdx.org/hami/1888.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,Wild Earth
 https://wildearth-plex.amagi.tv/masterR1080p.m3u8
 #EXTINF:-1,WionNews
 https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
+#EXTINF:-1,amc电影台
+https://hami.gxdx.org/hami/1546.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,momo亲子台
+https://hami.gxdx.org/hami/1865.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,momo綜合HD
 http://sg.jjg.ccwu.cc/stream/live1248.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1,momo综合台
+https://hami.gxdx.org/hami/2094.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,momo親子台HD
 https://cc.qquu.bid/nas2-hotel/stream/live1007.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1,nickjr.小尼克HD
 https://cc.qquu.bid/nas2-wireless/ovo-stream/live1266.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1,tvN
+https://hami.gxdx.org/hami/1884.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,三立iNEWS
 http://50.7.38.210:8072/ctiasia_twn/playlist.m3u8
 #EXTINF:-1,三立台湾台
@@ -320,6 +374,8 @@ https://epg.pw/stream/de717f629316508933939cc9d90e62b3a86d6377aff1ca390e1717e68c
 https://epg.pw/stream/5dc124caeeb73ea07e5542cca877600b90f87a42e72b579e267528c3411b073f.m3u8
 #EXTINF:-1,东森新闻
 https://epg.pw/stream/d91376ed07fba14fec3772dd7bfcc266f213294ded9193f751afb3e7ca95f573.m3u8
+#EXTINF:-1,东森新闻台
+https://hami.gxdx.org/hami/1564.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,东森综合
 https://epg.pw/stream/d8efe6bedc4a8852aafaf7f5e2c0f72096e12f314da5ce617922dd6802352486.m3u8
 #EXTINF:-1,东森美洲卫视
@@ -340,6 +396,8 @@ https://d2jc41c1shgcol.cloudfront.net/live/CtiNEWS1/playlist.m3u8
 https://hami.gxdx.org/hami/1562.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,中天綜合HD
 http://50.7.38.210:8072/ctizhonghe/playlist.m3u8
+#EXTINF:-1,中央气象署影音频道
+https://hami.gxdx.org/hami/1508.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,中視HD
 http://50.7.38.210:8072/zhongshihd_twn/playlist.m3u8?tid=MB8B7313326473133264&ct=19226&tsum=ae7506028e559f3a6e2a3519b2f6a91e
 #EXTINF:-1,中視新聞HD
@@ -352,8 +410,12 @@ https://hami.gxdx.org/hami/1568.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0
 https://hami.gxdx.org/hami/1567.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,中视经典
 https://hami.gxdx.org/hami/1566.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,中视菁采
+https://hami.gxdx.org/hami/1541.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,云南卫视
 https://mursor.ottiptv.cc/mcp/yunnan.m3u8?userid=625559087&sign=e9e167a7327d79036a26f797beebb10827df9f5a6cc9e7eb27e10c2e780782777371309f7e2a881fce0ad40e638d0aa608a8b91b7e7d1c7f213ab9483caa245dc7037666489e12c3369fe8b4ff&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,亚洲旅游台
+https://hami.gxdx.org/hami/2070.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,亞洲旅遊
 http://50.7.38.210:8072/asiatravel_twn/playlist.m3u8
 #EXTINF:-1,亞洲旅遊HD
@@ -392,10 +454,14 @@ https://epg.pw/stream/5f16dc7fc8aaaed3205516c63e4a8c24bca9dbba1181684244729cf574
 http://50.7.38.210:8072/animalplanet_twn/playlist.m3u8
 #EXTINF:-1,北京卫视
 https://mursor.ottiptv.cc/mcp/beijing.m3u8?userid=625559087&sign=574c172109852214017da57f25c9256575b7ae74d6ea361bd9eaa1e9f857206259f1705931aa71b73021bccb04425ace77d786e81661097998afbeef66275823eff3aa70ed159669109b28c6b654&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,华艺中文台
+https://hami.gxdx.org/hami/1825.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,华视新闻资讯
 https://hami.gxdx.org/hami/1569.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,南国都市4K
 https://tencentplay.gztv.com/live/nanguodushi.m3u8?txSecret=550af55c0ea34ce492748481415b6dfa&txTime=1903e7b17de
+#EXTINF:-1,博斯无限二台
+https://hami.gxdx.org/hami/1973.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,博斯无限台
 https://hami.gxdx.org/hami/1882.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,博斯無限
@@ -408,10 +474,14 @@ https://hami.gxdx.org/hami/1903.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0
 https://epg.pw/stream/f8e9fc9a8c76935a58f6c9295462febadcc2e06471bc7634a6cd4d7fe5a12b14.m3u8
 #EXTINF:-1,博斯运动一台
 https://hami.gxdx.org/hami/1845.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,博斯运动二台
+https://hami.gxdx.org/hami/2110.m3u8?key=e3HEEaNDvK7fpC81ISTwd9cA78iwLYp
 #EXTINF:-1,博斯運動一台HD
 https://sg.jjg.ccwu.cc/ovo-stream/live1261.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1,博斯運動二台HD
 http://sg.jjg.ccwu.cc/stream/live1225.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1,博斯高球一台
+https://hami.gxdx.org/hami/1846.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,博斯高球一台HD
 http://sg.jjg.ccwu.cc/alt-stream/live1117.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1,博斯魅力
@@ -420,18 +490,24 @@ https://epg.pw/stream/440e2c0585ce62fd999454df8770aef94a3631ed4dbb1036be6a191ce8
 https://hami.gxdx.org/hami/1972.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,原住民族電視
 https://cc.qquu.bid/nas2-wireless/alt-stream/live1122.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1,古典音乐台
+https://hami.gxdx.org/hami/1539.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,台視HD
 http://50.7.38.210:8072/ttv_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=5da2149d2e402b68b184766dd4402a21
 #EXTINF:-1,台視新聞HD
 http://50.7.38.210:8072/ttvnews_twn/playlist.m3u8?tid=m1edef566466e&ct=18603&tsum=391680939e45cff3dafd9a2dca2a06a8&st2=1607355890&ss=0f712d52ef8cd3ae3f76e5c420bfcac4
 #EXTINF:-1,台視綜合HD
 http://50.7.38.210:8072/ttvzhonghe/playlist.m3u8
+#EXTINF:-1,台視財經HD
+https://cc.qquu.bid/nas2-wireless/alt-stream/live1108.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1,台视
 https://hami.gxdx.org/hami/1519.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,台视新闻
 http://38.64.72.148/hls/modn/list/4013/chunklist1.m3u8
 #EXTINF:-1,台视新闻 HD
 http://38.64.72.148:80/hls/modn/list/4013/chunklist0.m3u8
+#EXTINF:-1,台视综合
+https://hami.gxdx.org/hami/1790.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,台视财经
 https://hami.gxdx.org/hami/1791.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,吉林卫视
@@ -470,8 +546,16 @@ https://mursor.ottiptv.cc/mcp/ningxia.m3u8?userid=625559087&sign=4da0156707e3dc5
 https://mursor.ottiptv.cc/mcp/anhui.m3u8?userid=625559087&sign=38df42c3a85c88e16f7bdcbf28045bc2522e5159e211104e82e9ba7c9908cb015ed5652fc8ec2f60ce42d53401b5be248eb7f903a1d54c3c8aa115a35d593961a442ccaa2f62c71333a073ab&auth_token=b53cabde7cf057c80eee65d5c77f0978
 #EXTINF:-1,寰宇新聞HD
 http://50.7.38.210:8072/huanyuxinwen_twn/playlist.m3u8
+#EXTINF:-1,寰宇新闻
+https://hami.gxdx.org/hami/2069.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,寰宇新闻台湾台
+https://hami.gxdx.org/hami/2133.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,寰宇财经台
+https://hami.gxdx.org/hami/1841.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,寵物頻道HD
 http://sg.jjg.ccwu.cc/stream/live1040.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1,尼克儿童频道
+https://hami.gxdx.org/hami/1851.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,尼克兒童頻道HD
 https://cc.qquu.bid/nas2-wireless/ovo-stream/live1255.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1,山东卫视
@@ -490,6 +574,8 @@ https://mursor.ottiptv.cc/mcp/guangxi.m3u8?userid=625559087&sign=636443dd93dfed1
 http://sg.jjg.ccwu.cc/stream/live1033.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1,延边卫视
 https://srs.iyb983.cn/video/CYS/index.m3u8
+#EXTINF:-1,影迷数位电影台
+https://hami.gxdx.org/hami/1689.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,影迷数位纪实台
 https://hami.gxdx.org/hami/2113.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,愛奇藝
@@ -550,6 +636,12 @@ http://50.7.38.210:8072/ftvtaiwan_twn/playlist.m3u8
 http://50.7.38.210:8072/ftvnew_taiwan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=20942af899eaa58ebf0bff8a7e9ce46b
 #EXTINF:-1,民視閩南頻道
 http://37.27.111.214:8080/live/6/hls.m3u8
+#EXTINF:-1,民视
+https://hami.gxdx.org/hami/1534.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,民视台湾
+https://hami.gxdx.org/hami/1579.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,民视影剧台
+https://hami.gxdx.org/hami/1551.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,民视新闻
 https://hami.gxdx.org/hami/1533.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,民视第一
@@ -562,8 +654,6 @@ http://192.187.124.34:81/live/qsjl.m3u8
 http://8.138.7.223/tv/jsws4k.php
 #EXTINF:-1,江西卫视
 https://mursor.ottiptv.cc/mcp/jiangxi.m3u8?userid=625559087&sign=47f5568a59b00d0ffdc0637df01a46ca85b8260241388837c510f7a71658eac23c52079fe96b5463130a49c6f76f1d5ca142815c117db92fbd2efc37dbdea445a036db4b632854914f034f6b11f9&auth_token=b53cabde7cf057c80eee65d5c77f0978
-#EXTINF:-1,河北三农
-http://1.94.31.214/php/hebei.php?id=sekj
 #EXTINF:-1,河北卫视
 http://120.76.248.139/live/bfgd/4200000108.m3u8
 #EXTINF:-1,河北少儿科教
@@ -596,12 +686,36 @@ http://sg.jjg.ccwu.cc/stream/live1038.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 https://hami.gxdx.org/hami/1743.m3u8?key=e3HEEaNDvK7fpC81ISTwd9cA78iwLYp
 #EXTINF:-1,爱尔达体育3台
 https://hami.gxdx.org/hami/1745.m3u8?key=e3HEEaNDvK7fpC81ISTwd9cA78iwLYp
+#EXTINF:-1,爱尔达体育4台
+https://hami.gxdx.org/hami/2055.m3u8?key=e3HEEaNDvK7fpC81ISTwd9cA78iwLYp
+#EXTINF:-1,爱尔达体育MAX1台
+https://hami.gxdx.org/hami/1853.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,爱尔达体育MAX2台
+https://hami.gxdx.org/hami/1854.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,爱尔达体育MAX3台
+https://hami.gxdx.org/hami/1855.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,爱尔达体育MAX4台
+https://hami.gxdx.org/hami/1856.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,爱尔达宠物运动台
+https://hami.gxdx.org/hami/1518.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,爱尔达影剧台
+https://hami.gxdx.org/hami/1517.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,爱尔达日韩台
+https://hami.gxdx.org/hami/2079.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,爱尔达综合
+https://hami.gxdx.org/hami/1573.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,猪哥亮歌厅秀
+https://hami.gxdx.org/hami/1548.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,甘肃卫视
 http://218.13.170.98:9901/tsfile/live/0141_1.m3u8
+#EXTINF:-1,电影原声台CMusic
+https://hami.gxdx.org/hami/1938.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,石家庄新闻综合
 https://live.sjzntv.cn/rftlive/809631088acd4294b547de1b96bb0001/809631088acd4294b547de1b96bb0001.m3u8
 #EXTINF:-1,福建漳州醉美沙滩翡翠湾
 https://gcalic.v.myalicdn.com/gc/fcw03_1/index.m3u8
+#EXTINF:-1,空中英语教室
+https://hami.gxdx.org/hami/1553.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,緯來日本HD
 http://50.7.38.210:8072/videolandjapan/playlist.m3u8?tid=mc2ccf10825296&ct=11722670369&tsum=6ad55b92dd6a7921cac540ff08f82a82
 #EXTINF:-1,緯來綜合HD
@@ -612,26 +726,30 @@ http://50.7.38.210:8072/videolandmax/playlist.m3u8?tid=mc2ccf10825296&ct=1172267
 http://50.7.38.210:8072/videolandmovie/playlist.m3u8
 #EXTINF:-1,緯來體育HD
 http://50.7.38.210:8072/videolandsport/playlist.m3u8
+#EXTINF:-1,罪案侦缉频道
+https://hami.gxdx.org/hami/2019.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,翡翠台4K
 http://cdn6.163189.xyz/163189/fct4k
 #EXTINF:-1,華藝中文台
 http://50.7.38.210:8072/weishichinese_twn/playlist.m3u8
 #EXTINF:-1,華視HD
 http://50.7.38.210:8072/ctshd_twn/playlist.m3u8?tid=m760743cf1f5e&ct=18335&tsum=9b0d2efb292253075aa4ec25cc439b81
-#EXTINF:-1,華視教育體育文化台
-https://cc.qquu.bid/nas2-wireless/alt-stream/live1119.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
+#EXTINF:-1,華視新聞資訊HD
+https://cc.qquu.bid/nas2-wireless/alt-stream/live1120.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1,西藏卫视
 https://mursor.ottiptv.cc/mcp/xizang.m3u8?userid=625559087&sign=b352e8163387db4fd967e1c100bbadcc392cc07e5bfebff440f65f98bf032167a65fd4032c96eb6fa65c0a4eeaab67db496e16fdc50d8fbf93c3e448eaa4ce2fdcba46cac8fbec14bae39498a5&auth_token=b53cabde7cf057c80eee65d5c77f0978
 #EXTINF:-1,贵州卫视
 https://mursor.ottiptv.cc/mcp/guizhou.m3u8?userid=625559087&sign=1a85de6e3896311da8c9835dde66e6821bf3b0ce6b47220d9770eb4108065eb0c8d92f9b6d9cda72b30eb6337842c9036bcc67c76cb9423fe93692bcf847a7bd45a92d3149e8c4d42081802fba9a&auth_token=b53cabde7cf057c80eee65d5c77f0978
 #EXTINF:-1,辽宁卫视
 https://mursor.ottiptv.cc/mcp/liaoning.m3u8?userid=625559087&sign=6d373e767c758d76a7a7943ccff75b00a159402c33dc403c80616fa6ebf2bc374fea0acaff777b743a061f84da232d37836154e075ddf2d96292fad5cadd289e54a2b7336317eb5da23cd9e7b13092&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,达文西频道
+https://hami.gxdx.org/hami/1547.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,達文西頻道
 http://5700.de5.net/mqlive/live.php?ip=61.63.19.241&url=http://61.63.19.241:5003/live1264.m3u8
+#EXTINF:-1,采昌影剧台
+https://hami.gxdx.org/hami/1635.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,重庆卫视
 https://mursor.ottiptv.cc/mcp/chongqing.m3u8?userid=625559087&sign=db7dc30e9f6df46fb36c5d38dede360034005bb419aeee986390463b6dcad80669f0545ee2e634907a6ef4b7e141ee5a11a164c5d7ca94c7221d7fab908132029e25980c6c55e97350fb98bd3ed0e050&auth_token=b53cabde7cf057c80eee65d5c77f0978
-#EXTINF:-1,重温经典
-http://8.138.7.223/tv/cwjd.php
 #EXTINF:-1,金光布袋戏
 https://hami.gxdx.org/hami/1915.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,鏡電視新聞HD
@@ -642,12 +760,22 @@ https://hami.gxdx.org/hami/2006.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0
 https://mursor.ottiptv.cc/mcp/shanxiws.m3u8?userid=625559087&sign=6e2f6d4ee5043806cbbe5b7c0b0124530d78a8f9edbbd14c2296c2e98026611d117052de242401fef2f5888ee13cd455ef8d16b8523d70d91144adcd61977df44dd7a81e97940b3626e6b0f3a01203&auth_token=b53cabde7cf057c80eee65d5c77f0978
 #EXTINF:-1,青海卫视
 https://mursor.ottiptv.cc/mcp/qinghai.m3u8?userid=625559087&sign=85ef615af835e9c0600774f4229deee6e0e8072899b18d984fbfb733f8109cbfaf678c46e77922b1a7d9923f4220701d9c72f19b20319d89cc9146f6a679d6cb88ffd4b43ca84d7f003ca8dc92bb&auth_token=b53cabde7cf057c80eee65d5c77f0978
+#EXTINF:-1,靖天中文台
+https://hami.gxdx.org/hami/2114.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,靖天卡通
 http://50.7.38.210:8072/jingtiancartoon_twn/playlist.m3u8
 #EXTINF:-1,靖天国际台
 https://epg.pw/stream/d3d02fa9532f7534b585d54c1d5c9d2efd49a5e08858e1f16750eec4448f083a.m3u8
+#EXTINF:-1,靖天日本台
+https://hami.gxdx.org/hami/1652.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,靖天映画
 http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv055
+#EXTINF:-1,靖天育乐台
+https://hami.gxdx.org/hami/2095.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,靖洋戏剧台
+https://hami.gxdx.org/hami/2096.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,非凡商业台
+https://hami.gxdx.org/hami/1649.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,非凡商業HD
 https://cc.qquu.bid/nas2-hotel/stream/live1012.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1,非凡新聞HD
@@ -680,6 +808,10 @@ http://sg.jjg.ccwu.cc/stream/live1213.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 http://sg.jjg.ccwu.cc/stream/live1210.m3u8?key=XqVGqY6w4-aUy3ROcV8WJdvlD2USxBfL
 #EXTINF:-1,鳳凰資訊台
 https://lihi.cc/R9JJ4
+#EXTINF:-1,麦卡贝综艺
+https://hami.gxdx.org/hami/2115.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
+#EXTINF:-1,麦哲伦频道
+https://hami.gxdx.org/hami/2093.m3u8?key=0a91c689988e5000119015531abd677ea1ecaf0b674350d7&direct=1
 #EXTINF:-1,黑龙江卫视
 https://mursor.ottiptv.cc/mcp/heilongjiang.m3u8?userid=625559087&sign=7b71aa74e4999114f578e1a0edbf65447fcd67b5a9888bb2f946831c721ce161065fa8d4bceea4065fef5a7e1fdc1c19cd696a2ea886f68d7cea59680c8a7e991dd357717892b1fbe3af512c05728c5c9fd67c&auth_token=b53cabde7cf057c80eee65d5c77f0978
 #EXTINF:-1,龍祥時代HD
